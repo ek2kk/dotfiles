@@ -45,6 +45,8 @@ done
 # These directories also hold runtime data, so only the config file is linked
 link .config/herdr/config.toml
 link .config/zed/settings.json
+link .warp/settings.toml
+link .warp/themes/kanagawa-dragon.yaml
 
 install_font ObelMono 462b58d6d95e8541e01e45a9848c59f4fb24718c2d19706ad1476d2b617a5dd1
 install_font ObelMonoMasked cfa91f8192bae87b0a9ccb6abf36d092b9149bf83e4d2d377c24ff82f06543a1

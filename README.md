@@ -6,7 +6,8 @@
 
 - `.zshenv`, `.zprofile`, `.zshrc` — Zsh, Homebrew, OrbStack, aliases, `zoxide`, `fzf` и плагины;
 - `.config/starship.toml` — prompt Starship в палитре Kanagawa Dragon;
-- `.config/ghostty/config` — терминал Ghostty;
+- `.warp/settings.toml`, `.warp/themes/` - терминал Warp;
+- `.config/ghostty/config` - сохранённая конфигурация Ghostty для возврата;
 - `.config/herdr/config.toml` — workspaces, вкладки и AI-агенты внутри терминала;
 - `.config/aerospace/aerospace.toml` — tiling window manager AeroSpace и hotkeys;
 - `.config/fastfetch/config.jsonc` — system info в терминале;

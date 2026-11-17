@@ -46,7 +46,7 @@ herdr server reload-config
 | `Shift-L` | Открыть lazygit в новой панели |
 | `Shift-R` | Перечитать конфиг |
 
-Cmd-T и Cmd-W управляют внешними вкладками Ghostty; для закрытия вкладки Herdr
+Cmd-T и Cmd-W управляют внешними вкладками Warp; для закрытия вкладки Herdr
 использовать Ctrl-B, Shift-X.
 Option-сочетания заняты AeroSpace, поэтому здесь они не используются.
 
@@ -54,7 +54,7 @@ Option-сочетания заняты AeroSpace, поэтому здесь он
 
 - Тема `terminal`: herdr использует цвета текущего терминала.
 - `new_cwd = "follow"`: новые панели и вкладки наследуют рабочую директорию.
-- `hide_tab_bar_when_single_tab = true`: панель вкладок скрыта, пока вкладка одна.
+- `hide_tab_bar_when_single_tab = false`: панель вкладок видна даже при одной вкладке.
 - `window_title`: заголовок окна из имени workspace и заголовка терминала.
 - В sidebar для Claude показан заголовок сессии вместо имени агента.
 - `[experimental] pane_history = true`: экспериментальная история панелей.

@@ -19,6 +19,7 @@ brew install node
   `scrolloff=10`, smart case search, splits вправо и вниз.
 - `Kanagawa Dragon` с прозрачным фоном, Treesitter, lualine и render-markdown.
 - `Snacks`: explorer, picker, grep, dashboard и notifications.
+- `Oil`: редактирование содержимого папки как буфера, в дополнение к дереву Snacks.
 - LSP через Mason: `lua_ls`, `ruff`, `ty`, `bashls`; completion — `blink.cmp`.
 - Format on save: Prettier (JSON/YAML/Markdown), Stylua (Lua), Ruff (Python),
   shfmt (sh); `:ToggleFormatter` отключает его для текущего буфера.
@@ -30,6 +31,7 @@ brew install node
 | Бинд | Действие |
 | --- | --- |
 | `Space e` / `Cmd-E` | File explorer |
+| `-` | Oil: папка текущего файла; `:w` применяет изменения |
 | `Space ff` | Найти файл |
 | `Space fs` | Grep |
 | `Space gg` | LazyGit (нужен `brew install lazygit`) |
