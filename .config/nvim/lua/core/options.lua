@@ -18,6 +18,7 @@ opt.smartcase = true
 opt.cursorline = true
 opt.signcolumn = "yes"
 opt.laststatus = 3
+opt.tabline = "%!v:lua.require'core.tabline'.render()"
 opt.winborder = "rounded"
 
 opt.foldmethod = "expr"

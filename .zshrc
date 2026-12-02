@@ -101,7 +101,8 @@ alias v="nvim"
 
 # ---------- AI / Kubernetes / Herdr ----------
 alias po="perry opencode"
-alias pc="perry codex"
+alias pc="perry codex --yolo"
+alias pp="perry pi --perry-model qwen"
 alias hw="herdr session attach work"
 alias hp="herdr session attach personal"
 

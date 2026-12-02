@@ -6,8 +6,11 @@ return {
       ensure_installed = {
         "lua_ls",
         "ruff",
-        "ty",
+        "basedpyright",
         "bashls",
+      },
+      automatic_enable = {
+        exclude = { "ty" },
       },
     },
     dependencies = {

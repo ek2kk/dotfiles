@@ -20,7 +20,8 @@ brew install node
 - `Kanagawa Dragon` с прозрачным фоном, Treesitter, lualine и render-markdown.
 - `Snacks`: explorer, picker, grep, dashboard и notifications.
 - `Oil`: редактирование содержимого папки как буфера, в дополнение к дереву Snacks.
-- LSP через Mason: `lua_ls`, `ruff`, `ty`, `bashls`; completion — `blink.cmp`.
+- LSP через Mason: `lua_ls`, `ruff`, `basedpyright`, `bashls`. Автоподключение `ty` отключено.
+  Автодополнение через `blink.cmp`.
 - Format on save: Prettier (JSON/YAML/Markdown), Stylua (Lua), Ruff (Python),
   shfmt (sh); `:ToggleFormatter` отключает его для текущего буфера.
 - Общая строка статуса, постоянная sign column, скруглённые рамки всплывающих

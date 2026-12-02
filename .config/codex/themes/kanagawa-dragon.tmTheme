@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>name</key>
+	<string>Kanagawa Dragon</string>
+	<!-- Syntax colors from the Dragon variant in rebelot/kanagawa.nvim. -->
+	<key>settings</key>
+	<array>
+		<dict>
+			<key>settings</key>
+			<dict>
+				<key>background</key><string>#181616</string>
+				<key>foreground</key><string>#c5c9c5</string>
+				<key>selection</key><string>#393836</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>scope</key><string>comment, punctuation.definition.comment</string>
+			<key>settings</key><dict><key>foreground</key><string>#737c73</string></dict>
+		</dict>
+		<dict>
+			<key>scope</key><string>string</string>
+			<key>settings</key><dict><key>foreground</key><string>#8a9a7b</string></dict>
+		</dict>
+		<dict>
+			<key>scope</key><string>constant, variable.other.constant</string>
+			<key>settings</key><dict><key>foreground</key><string>#b6927b</string></dict>
+		</dict>
+		<dict>
+			<key>scope</key><string>constant.numeric</string>
+			<key>settings</key><dict><key>foreground</key><string>#a292a3</string></dict>
+		</dict>
+		<dict>
+			<key>scope</key><string>keyword, storage</string>
+			<key>settings</key><dict><key>foreground</key><string>#8992a7</string></dict>
+		</dict>
+		<dict>
+			<key>scope</key><string>keyword.operator, meta.preprocessor, string.regexp</string>
+			<key>settings</key><dict><key>foreground</key><string>#c4746e</string></dict>
+		</dict>
+		<dict>
+			<key>scope</key><string>entity.name.function, support.function, variable.function</string>
+			<key>settings</key><dict><key>foreground</key><string>#8ba4b0</string></dict>
+		</dict>
+		<dict>
+			<key>scope</key><string>entity.name.type, entity.name.class, support.type, support.class</string>
+			<key>settings</key><dict><key>foreground</key><string>#8ea4a2</string></dict>
+		</dict>
+		<dict>
+			<key>scope</key><string>punctuation</string>
+			<key>settings</key><dict><key>foreground</key><string>#9e9b93</string></dict>
+		</dict>
+		<dict>
+			<key>scope</key><string>markup.inserted</string>
+			<key>settings</key><dict><key>foreground</key><string>#76946a</string></dict>
+		</dict>
+		<dict>
+			<key>scope</key><string>markup.deleted</string>
+			<key>settings</key><dict><key>foreground</key><string>#c34043</string></dict>
+		</dict>
+		<dict>
+			<key>scope</key><string>markup.changed</string>
+			<key>settings</key><dict><key>foreground</key><string>#dca561</string></dict>
+		</dict>
+	</array>
+</dict>
+</plist>

@@ -6,18 +6,37 @@ dotfiles=$(cd "$(dirname "$0")" && pwd)
 stamp=$(date +%Y%m%d%H%M%S)
 
 link() {
-	local src=$dotfiles/$1 target=$HOME/$1
+	local destination=${2:-$1}
+	local src=$dotfiles/$1 target=$HOME/$destination
 
 	[ "$(readlink "$target" || true)" = "$src" ] && return 0
 
 	mkdir -p "$(dirname "$target")"
 	if [ -e "$target" ] || [ -L "$target" ]; then
 		mv "$target" "$target.bak.$stamp"
-		echo "backed up $1 to $1.bak.$stamp"
+		echo "backed up $destination to $destination.bak.$stamp"
 	fi
 	ln -s "$src" "$target"
-	echo "linked $1"
+	echo "linked $destination"
 }
+
+if [ "${1:-}" = --pycharm ]; then
+	pycharm_options='Library/Application Support/JetBrains/PyCharm2026.3/options'
+	if [ ! -d "$HOME/$pycharm_options" ]; then
+		printf 'PyCharm settings directory not found: %s\n' "$HOME/$pycharm_options" >&2
+		exit 1
+	fi
+	if pgrep -x pycharm >/dev/null; then
+		printf 'Quit PyCharm before linking its settings.\n' >&2
+		exit 1
+	else
+		[ "$?" -eq 1 ] || exit 1
+	fi
+	for file in editor-font.xml laf.xml colors.scheme.xml; do
+		link ".config/pycharm/$file" "$pycharm_options/$file"
+	done
+	exit 0
+fi
 
 # Same files and checksums as https://typographic.systems/install.sh, but pinned here
 install_font() {
@@ -44,6 +63,11 @@ done
 
 # These directories also hold runtime data, so only the config file is linked
 link .config/herdr/config.toml
+link .config/codex/themes/kanagawa-dragon.tmTheme .codex/themes/kanagawa-dragon.tmTheme
+link .config/codex/themes/kanagawa-dragon.tmTheme .perry-codex/themes/kanagawa-dragon.tmTheme
+link .config/opencode/cli.json
+link .config/pi/themes/kanagawa-dragon.json .perry-pi/themes/kanagawa-dragon.json
+link .config/rex/init.lua
 link .config/zed/settings.json
 link .warp/settings.toml
 link .warp/themes/kanagawa-dragon.yaml

@@ -1,0 +1,6 @@
+{
+  "plugins": ["./herdr-opencode"],
+  "theme": {
+    "name": "system"
+  }
+}

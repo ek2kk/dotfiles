@@ -10,7 +10,7 @@ new_cwd = "follow"
 
 [keys]
 # Press Ctrl-B, release Ctrl, then press the action key (English or Russian layout).
-# Cmd shortcuts stay with Warp; Option shortcuts stay with AeroSpace.
+# Cmd shortcuts stay with the terminal; Option shortcuts stay with AeroSpace.
 prefix = "ctrl+b"
 
 # Tabs: create, close, cycle, select by number.

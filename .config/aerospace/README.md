@@ -36,7 +36,7 @@ Workspaces `1–7` постоянные: пустые не скрываются.
 | --- | --- |
 | `Alt-B` | Workspace 1 и Dia |
 | `Alt-F` | Finder |
-| `Alt-Q` | Workspace 2 и Warp |
+| `Alt-Q` | Workspace 2 и Rex |
 | `Alt-S` | Workspace 3 и LOOP |
 | `Alt-T` | Workspace 3 и Telegram |
 | `Alt-G` | Workspace 5 и ChatGPT |
@@ -59,6 +59,6 @@ Workspaces `1–7` постоянные: пустые не скрываются.
 
 - Finder, System Settings и V2Box открываются floating.
 - Dia открывается в workspace 1.
-- Warp и Zed — в workspace 2.
+- Rex и Zed - в workspace 2.
 - LOOP и Telegram — в workspace 3.
 - ChatGPT и Codex — в workspace 5.
